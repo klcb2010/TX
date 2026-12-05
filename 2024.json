@@ -1,6 +1,6 @@
 
 {
-  "spider": "./aowu.png",
+  "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png",
   "lives": [
  
    {"name":"WebView","type":0,"url":"https://hk.gh-proxy.org/https://raw.githubusercontent.com/klcb2010/webhtv/main/mod/channels.m3u","ua":"okhttp/3.15","epg":"http://127.0.0.1:10079/p/0/proxy/https://epg.cdn.loc.cc?ch={name}&date={date}","logo":"http://127.0.0.1:10079/p/0/proxy/https://cdn.jsdmirror.com/gh/fanmingming/live@master/tv/{name}.png"},
