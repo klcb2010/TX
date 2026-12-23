@@ -40,19 +40,6 @@
 	{"key":"哔哩合集","name":"歌曲MV","type":3,"api":"csp_Bili","searchable":1,"quickSearch":0,"filterable":1,"changeable":0,"style":{"type":"rect","ratio":1.433},"ext":{"json":"./bilibli_peizhi.json"}},
 
 
-	{"name":"韩剧┃[影视]","key":"Hxq","type":3,"jar": "./aowu.png","api":"csp_HxqAmns","searchable":1,"quickSearch":1,"changeable":1},
-	{"name":"金牌┃[影视]","key":"JinPai","type":3,"jar": "./aowu.png","api":"csp_JinPaiAmns","searchable":1,"quickSearch":1,"changeable":1},
-	 {"name":"师兄┃[影视]","jar": "./aowu.png","key":"AppV7Dsx","type":3,"api":"csp_AppV7Amns","searchable":1,"quickSearch":1,"changeable":0,"ext":"AppV7Dsx"},
-    {"name":"🎬嗷嗚|漫剧","key":"MjHggg", "jar": "./aowu.png","type":3,"api":"csp_HgggAmns","searchable":0,"quickSearch":0,"changeable":0,"ext":"comic_series"},
-    {"name":"🎬嗷嗚|短剧","key":"DjHggg", "jar": "./aowu.png","type":3,"api":"csp_HgggAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":"short_play"},
-    {"name":"🎬豪堪|短剧","key":"HHkk", "jar": "./aowu.png","type":3,"api":"csp_HHkkAmns","searchable":1,"quickSearch":1,"changeable":0,"genre":"shortdrama"},
-    {"name":"🎬盒马|短剧","key":"Hema", "jar": "./aowu.png","type":3,"api":"csp_HemaAmns","searchable":1,"quickSearch":1,"changeable":0,"genre":"shortdrama"},
-    {"name":"🎬拜拜|短剧","key":"Bddj", "jar": "./aowu.png","type":3,"api":"csp_BddjAmns","searchable":1,"quickSearch":1,"changeable":0,"genre":"shortdrama"},
-    {"name":"🎬围观|短剧","key":"Wgdj", "jar": "./aowu.png","type":3,"api":"csp_WgdjAmns","searchable":1,"quickSearch":1,"changeable":0,"genre":"shortdrama"},
-    {"name":"🎬喵喵|短剧","key":"Qmdj", "jar": "./aowu.png","type":3,"api":"csp_QmdjAmns","searchable":1,"quickSearch":1,"changeable":0,"genre":"shortdrama"},
-    {"name":"🎬星星|短剧","key":"Xydj", "jar": "./aowu.png","type":3,"api":"csp_XydjAmns","searchable":1,"quickSearch":1,"changeable":0,"genre":"shortdrama"},
-
-
     {"key":"DJHub","name":"聚合[短剧]","type":3,"api":"csp_DJHub","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"genre":"shortdrama"},
     {"key":"酷酷","name":"酷酷[音乐]","type":3,"api":"csp_KuKuMusic","searchable":1,"quickSearch":1,"filterable":0,"changeable":0,"style":{"type":"oval","ratio":1}},
     {"key":"聚合音乐","name":"聚合[音乐]","type":3,"api":"csp_MusicBox","searchable":1,"quickSearch":1,"changeable":0,"filterable":1,"style":{"type":"rect","ratio":1}},
