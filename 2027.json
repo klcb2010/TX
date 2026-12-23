@@ -42,11 +42,7 @@
 
 	{"name":"韩剧┃[影视]","key":"Hxq","type":3,"jar": "./aowu.png","api":"csp_HxqAmns","searchable":1,"quickSearch":1,"changeable":1},
 	{"name":"金牌┃[影视]","key":"JinPai","type":3,"jar": "./aowu.png","api":"csp_JinPaiAmns","searchable":1,"quickSearch":1,"changeable":1},
-	{"name":"①线┃[影视]","jar": "./aowu.png","key":"AppV7Fz","type":3,"api":"csp_AppV7Amns","searchable":1,"quickSearch":1,"changeable":0,"ext":"AppV7Fz"},
-    {"name":"③线┃[影视]","jar": "./aowu.png","key":"AppV7Zjdr","type":3,"api":"csp_AppV7Amns","searchable":1,"quickSearch":1,"changeable":0,"ext":"AppV7Zjdr"},
-    {"name":"⑦线┃[影视]","jar": "./aowu.png","key":"AppV7Llq","type":3,"api":"csp_AppV7Amns","searchable":1,"quickSearch":1,"changeable":0,"ext":"AppV7Llq"},
-    {"name":"⑨线┃[影视]","jar": "./aowu.png","key":"AppV7Xhr","type":3,"api":"csp_AppV7Amns","searchable":1,"quickSearch":1,"changeable":0,"ext":"AppV7Xhr"},
-    {"name":"师兄┃[影视]","jar": "./aowu.png","key":"AppV7Dsx","type":3,"api":"csp_AppV7Amns","searchable":1,"quickSearch":1,"changeable":0,"ext":"AppV7Dsx"},
+	 {"name":"师兄┃[影视]","jar": "./aowu.png","key":"AppV7Dsx","type":3,"api":"csp_AppV7Amns","searchable":1,"quickSearch":1,"changeable":0,"ext":"AppV7Dsx"},
     {"name":"🎬嗷嗚|漫剧","key":"MjHggg", "jar": "./aowu.png","type":3,"api":"csp_HgggAmns","searchable":0,"quickSearch":0,"changeable":0,"ext":"comic_series"},
     {"name":"🎬嗷嗚|短剧","key":"DjHggg", "jar": "./aowu.png","type":3,"api":"csp_HgggAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":"short_play"},
     {"name":"🎬豪堪|短剧","key":"HHkk", "jar": "./aowu.png","type":3,"api":"csp_HHkkAmns","searchable":1,"quickSearch":1,"changeable":0,"genre":"shortdrama"},
