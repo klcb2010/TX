@@ -10,7 +10,7 @@
 
 	{"key":"Douban","name":"更新日期 26 12 23","type":3,"api":"csp_Douban","searchable":0,"quickSearch":0,"filterable":1,"ext":"./douban.json"},
 	{"key":"Market","name":"相关软件","type":3,"api":"csp_Market","searchable":0,"changeable":0,"indexs":0,"filterable":1,"style":{"type":"list"},"ext":{"categories":[{"name":"相关软件","url":"https://pan.quark.cn/s/d7cd1c249080"}]}},
-	{"key":"综合设置","name":"肥猫配置","type":3,"api":"csp_PanSettings","searchable":0,"changeable":0,"indexs":0,"style":{"type":"rect","ratio":1.597}},
+	{"key":"综合设置","name":"网盘配置","type":3,"api":"csp_PanSettings","searchable":0,"changeable":0,"indexs":0,"style":{"type":"rect","ratio":1.597}},
 	{"key":"花卷免登录夸克","name":"花卷夸克[网盘]","type":3,"api":"./花卷免登录夸克.py","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"ext":{"quark_cookie":"","accel":"1","accel_thread":"96","fast":"1"}},
     {"key":"快映免登录夸克","name":"快映夸克[网盘]","type":3,"api":"./快映免登录夸克.py","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"ext":{"quark_cookie":"","accel":"1","accel_thread":"96","fast":"1"}},
     {"key":"玩偶","name":"玩偶[网盘]","type":3,"api":"csp_Wogg","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"ext":{"site":["https://wogg.xxooo.cf","https://woggpan.888484.xyz","https://wogg.333232.xyz","http://woggpan.xxooo.cf","https://www.wogg.one"],"filter":"https://tc-new.z.wiki/autoupload/iYHTWVx6T8RrCmqdGD6MOdiO_OyvX7mIgxFBfDMDErs/20260320/oOf4/wogg.json"},"timeout":60},
