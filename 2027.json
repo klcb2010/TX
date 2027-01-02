@@ -28,7 +28,10 @@
     {"key":"d","name":"BT影视","type":3,"api":"./BT.py","searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"playerType":2},
     {"key":"葫芦","name":"咕噜咕噜","type":3,"api":"./gulu.py","searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"playerType":2},
 	{"key":"薯条","name":"薯条[影视]","type":3,"api":"csp_AppDrama","searchable":1,"quickSearch":1,"filterable":1,"ext":{"appName":"薯条影视","publicKey":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB","dataKey":"A1VACZJWDKRZY1P3MFV0DDRAZ3F3PT0=","dataIv":"OC1A06E197EF10CF3F6058CA7A803B5E","pkg":"com.st.standroid","host":"http://122.228.193.211:18008","site":"https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt","version":"5.0.0.1","decrypt":"0"}},
+<<<<<<< HEAD
     {"key":"瓜子影视","name":"瓜子[影视]","type":3,"api":"csp_Gz360","searchable":1,"quickSearch":1,"filterable":1},
+=======
+>>>>>>> refs/remotes/origin/master
     {"key": "seed百度", "name": "seed百度[网盘]", "type": 3, "api": "./SeedHub_baidu.py","searchable": 1, "changeable": 1, "quickSearch": 1, "filterable": 1, "playerType": 2},
 	{"key": "seed夸克", "name": "seed夸克[网盘]", "type": 3, "api": "./SeedHub_kuake.py", "searchable": 1, "changeable": 1, "quickSearch": 1, "filterable": 1, "playerType": 2},
     {"key":"py_bubuzhuiju","name":"布布追剧clun","type":3,"api":"./bubuzhuiju.py","searchable":1,"quickSearch":1,"filterable":1},
